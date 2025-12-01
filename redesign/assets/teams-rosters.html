@@ -1,0 +1,1303 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>TNE United Express | Team Hub 2025</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400&amp;family=Oswald:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      .font-oswald {
+        font-family: 'Oswald', sans-serif;
+      }
+      .font-mono {
+        font-family: 'Space Mono', monospace;
+      }
+      .font-sans {
+        font-family: 'Inter', sans-serif;
+      }
+      ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0a0a0a;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #333;
+        border-radius: 3px;
+      }
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .animate-enter {
+        animation: fadeIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+      .delay-100 {
+        animation-delay: 100ms;
+      }
+      .delay-200 {
+        animation-delay: 200ms;
+      }
+      .delay-300 {
+        animation-delay: 300ms;
+      }
+    </style>
+    <link
+      id="all-fonts-link-font-geist"
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&amp;display=swap"
+    />
+    <style id="all-fonts-style-font-geist">
+      .font-geist {
+        font-family: 'Geist', sans-serif !important;
+      }
+    </style>
+    <link
+      id="all-fonts-link-font-roboto"
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&amp;display=swap"
+    />
+    <style id="all-fonts-style-font-roboto">
+      .font-roboto {
+        font-family: 'Roboto', sans-serif !important;
+      }
+    </style>
+    <link
+      id="all-fonts-link-font-montserrat"
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&amp;display=swap"
+    />
+    <style id="all-fonts-style-font-montserrat">
+      .font-montserrat {
+        font-family: 'Montserrat', sans-serif !important;
+      }
+    </style>
+    <link
+      id="all-fonts-link-font-poppins"
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap"
+    />
+    <style id="all-fonts-style-font-poppins">
+      .font-poppins {
+        font-family: 'Poppins', sans-serif !important;
+      }
+    </style>
+    <link
+      id="all-fonts-link-font-playfair"
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;900&amp;display=swap"
+    />
+    <style id="all-fonts-style-font-playfair">
+      .font-playfair {
+        font-family: 'Playfair Display', serif !important;
+      }
+    </style>
+    <link
+      id="all-fonts-link-font-instrument-serif"
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:wght@400;500;600;700&amp;display=swap"
+    />
+    <style id="all-fonts-style-font-instrument-serif">
+      .font-instrument-serif {
+        font-family: 'Instrument Serif', serif !important;
+      }
+    </style>
+    <link
+      id="all-fonts-link-font-merriweather"
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&amp;display=swap"
+    />
+    <style id="all-fonts-style-font-merriweather">
+      .font-merriweather {
+        font-family: 'Merriweather', serif !important;
+      }
+    </style>
+    <link
+      id="all-fonts-link-font-bricolage"
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@300;400;500;600;700&amp;display=swap"
+    />
+    <style id="all-fonts-style-font-bricolage">
+      .font-bricolage {
+        font-family: 'Bricolage Grotesque', sans-serif !important;
+      }
+    </style>
+    <link
+      id="all-fonts-link-font-jakarta"
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap"
+    />
+    <style id="all-fonts-style-font-jakarta">
+      .font-jakarta {
+        font-family: 'Plus Jakarta Sans', sans-serif !important;
+      }
+    </style>
+    <link
+      id="all-fonts-link-font-manrope"
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap"
+    />
+    <style id="all-fonts-style-font-manrope">
+      .font-manrope {
+        font-family: 'Manrope', sans-serif !important;
+      }
+    </style>
+    <link
+      id="all-fonts-link-font-space-grotesk"
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap"
+    />
+    <style id="all-fonts-style-font-space-grotesk">
+      .font-space-grotesk {
+        font-family: 'Space Grotesk', sans-serif !important;
+      }
+    </style>
+    <link
+      id="all-fonts-link-font-work-sans"
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700;800&amp;display=swap"
+    />
+    <style id="all-fonts-style-font-work-sans">
+      .font-work-sans {
+        font-family: 'Work Sans', sans-serif !important;
+      }
+    </style>
+    <link
+      id="all-fonts-link-font-pt-serif"
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&amp;display=swap"
+    />
+    <style id="all-fonts-style-font-pt-serif">
+      .font-pt-serif {
+        font-family: 'PT Serif', serif !important;
+      }
+    </style>
+    <link
+      id="all-fonts-link-font-geist-mono"
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@300;400;500;600;700&amp;display=swap"
+    />
+    <style id="all-fonts-style-font-geist-mono">
+      .font-geist-mono {
+        font-family: 'Geist Mono', monospace !important;
+      }
+    </style>
+    <link
+      id="all-fonts-link-font-space-mono"
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap"
+    />
+    <style id="all-fonts-style-font-space-mono">
+      .font-space-mono {
+        font-family: 'Space Mono', monospace !important;
+      }
+    </style>
+    <link
+      id="all-fonts-link-font-quicksand"
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&amp;display=swap"
+    />
+    <style id="all-fonts-style-font-quicksand">
+      .font-quicksand {
+        font-family: 'Quicksand', sans-serif !important;
+      }
+    </style>
+    <link
+      id="all-fonts-link-font-nunito"
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700;800&amp;display=swap"
+    />
+    <style id="all-fonts-style-font-nunito">
+      .font-nunito {
+        font-family: 'Nunito', sans-serif !important;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-[#F2F2F2] text-[#111] antialiased min-h-screen flex flex-col font-sans selection:bg-red-500/20 selection:text-red-900"
+  >
+    <!-- Navbar -->
+    <nav
+      class="sticky top-0 z-50 w-full bg-[#0a0a0a]/90 backdrop-blur-md border-b border-white/5 supports-[backdrop-filter]:bg-[#0a0a0a]/80"
+    >
+      <div
+        class="max-w-[1400px] mx-auto px-6 h-14 flex items-center justify-between"
+      >
+        <!-- Brand -->
+        <div class="flex items-center gap-3">
+          <div
+            class="w-6 h-6 rounded bg-gradient-to-tr from-red-600 to-orange-600 flex items-center justify-center shadow-[0_0_15px_rgba(220,38,38,0.4)]"
+          >
+            <span
+              class="font-oswald font-bold text-white text-[10px] italic leading-none pt-0.5"
+              >TNE</span
+            >
+          </div>
+          <div class="h-4 w-[1px] bg-white/10 mx-1"></div>
+          <a
+            href="#"
+            class="text-white/90 font-medium tracking-tight text-sm hover:text-white transition-colors"
+          >
+            Hub
+          </a>
+        </div>
+
+        <!-- Center Links -->
+        <div class="hidden md:flex items-center gap-6">
+          <a
+            href="#"
+            class="text-xs font-medium text-stone-400 hover:text-white transition-colors uppercase tracking-wide"
+            >Dashboard</a
+          >
+          <a
+            href="#"
+            class="text-xs font-medium text-white transition-colors uppercase tracking-wide"
+            >Teams</a
+          >
+          <a
+            href="#"
+            class="text-xs font-medium text-stone-400 hover:text-white transition-colors uppercase tracking-wide"
+            >Schedule</a
+          >
+          <a
+            href="#"
+            class="text-xs font-medium text-stone-400 hover:text-white transition-colors uppercase tracking-wide"
+            >Directory</a
+          >
+        </div>
+
+        <!-- Right Actions -->
+        <div class="flex items-center gap-3">
+          <div
+            class="hidden lg:flex items-center gap-2 px-2 py-1 bg-white/5 border border-white/10 rounded-md"
+          >
+            <div
+              class="w-1.5 h-1.5 rounded-full bg-emerald-500 shadow-[0_0_5px_rgba(16,185,129,0.5)]"
+            ></div>
+            <span class="text-[10px] text-stone-300 font-mono"
+              >SEASON ACTIVE</span
+            >
+          </div>
+          <div
+            class="w-8 h-8 rounded-full bg-stone-800 border border-white/10 flex items-center justify-center text-stone-400 hover:text-white hover:border-white/30 transition-all cursor-pointer"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-user"
+            >
+              <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header
+      class="relative bg-[#050505] pt-16 pb-24 overflow-hidden border-b border-white/5"
+    >
+      <!-- Background Grid -->
+      <div
+        class="[mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] absolute top-0 right-0 bottom-0 left-0"
+      ></div>
+
+      <!-- Glow -->
+      <div
+        class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-red-600/20 rounded-full blur-[120px] pointer-events-none"
+      ></div>
+
+      <div class="relative z-10 max-w-[1400px] mx-auto px-6">
+        <div class="flex flex-col items-start gap-6">
+          <div class="animate-enter">
+            <div
+              class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full border border-red-500/20 bg-red-500/10 text-red-400 text-[11px] font-mono tracking-wide uppercase mb-4"
+            >
+              <span class="relative flex h-1.5 w-1.5">
+                <span
+                  class="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"
+                ></span>
+                <span
+                  class="relative inline-flex rounded-full h-1.5 w-1.5 bg-red-500"
+                ></span>
+              </span>
+              Live Updates
+            </div>
+            <h1
+              class="text-4xl md:text-5xl font-semibold text-white tracking-tight mb-3"
+            >
+              Express <span class="text-stone-500">Rosters</span>
+            </h1>
+            <p
+              class="text-stone-400 text-sm md:text-base max-w-xl font-light leading-relaxed"
+            >
+              Access real-time schedules, roster details, and practice locations
+              for the 2025-26 season. Manage your team view below.
+            </p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main
+      class="flex-1 w-full max-w-[1400px] mx-auto px-6 -mt-10 relative z-20 pb-20"
+    >
+      <!-- Controls Bar -->
+      <div
+        class="bg-white rounded-lg shadow-[0_2px_10px_-2px_rgba(0,0,0,0.05)] border border-stone-200 p-1.5 mb-8 flex flex-col md:flex-row items-center justify-between gap-2 animate-enter"
+      >
+        <div
+          class="flex items-center gap-2 w-full md:w-auto overflow-x-auto no-scrollbar"
+        >
+          <button
+            class="px-3 py-1.5 rounded bg-stone-100 text-stone-900 text-xs font-medium shadow-sm border border-stone-200 hover:border-stone-300 transition-colors whitespace-nowrap"
+          >
+            All Teams
+          </button>
+          <div class="w-[1px] h-4 bg-stone-200 mx-1"></div>
+          <button
+            class="px-3 py-1.5 rounded hover:bg-stone-50 text-stone-500 hover:text-stone-900 text-xs font-medium transition-colors whitespace-nowrap"
+          >
+            Boys Express
+          </button>
+          <button
+            class="px-3 py-1.5 rounded hover:bg-stone-50 text-stone-500 hover:text-stone-900 text-xs font-medium transition-colors whitespace-nowrap"
+          >
+            Boys TNE
+          </button>
+          <button
+            class="px-3 py-1.5 rounded hover:bg-stone-50 text-stone-500 hover:text-stone-900 text-xs font-medium transition-colors whitespace-nowrap"
+          >
+            Girls Program
+          </button>
+        </div>
+
+        <div class="flex items-center gap-2 w-full md:w-auto relative">
+          <div class="relative w-full md:w-64 group">
+            <div
+              class="absolute inset-y-0 left-0 pl-2.5 flex items-center pointer-events-none"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-search text-stone-400 group-focus-within:text-stone-600 transition-colors"
+              >
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.3-4.3"></path>
+              </svg>
+            </div>
+            <input
+              type="text"
+              placeholder="Filter by coach or grade..."
+              class="block w-full pl-8 pr-3 py-1.5 text-xs border-none bg-transparent text-stone-900 placeholder-stone-400 focus:outline-none focus:ring-0"
+            />
+          </div>
+          <div class="w-[1px] h-4 bg-stone-200 hidden md:block"></div>
+          <button
+            class="hidden md:flex items-center justify-center w-7 h-7 rounded hover:bg-stone-100 text-stone-400 hover:text-stone-900 transition-colors"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-arrow-up-down"
+            >
+              <path d="m21 16-4 4-4-4"></path>
+              <path d="M17 20V4"></path>
+              <path d="m3 8 4-4 4 4"></path>
+              <path d="M7 4v16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Team Grid -->
+      <div
+        class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 animate-enter delay-200"
+      >
+        <!-- Card 1 -->
+        <div
+          class="group bg-white rounded-lg border border-stone-200 hover:border-stone-300 hover:shadow-[0_8px_30px_rgba(0,0,0,0.04)] transition-all duration-300 flex flex-col overflow-hidden"
+        >
+          <div class="p-6 h-full flex flex-col relative">
+            <!-- Header Actions -->
+            <div class="flex items-center justify-between mb-6">
+              <button
+                class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-stone-100 border border-stone-200 hover:border-stone-300 hover:bg-stone-50 transition-colors group"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-graduation-cap text-stone-400 group-hover:text-stone-600"
+                >
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+                <span
+                  class="text-[10px] font-medium text-stone-600 uppercase tracking-wider font-mono"
+                  >Grade 4</span
+                >
+              </button>
+              <button
+                class="w-8 h-8 rounded-full flex items-center justify-center text-stone-400 hover:text-yellow-500 hover:bg-yellow-50 transition-all"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-star"
+                >
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                  ></polygon>
+                </svg>
+              </button>
+            </div>
+
+            <!-- Title Section -->
+            <div class="mb-6 space-y-1">
+              <div
+                class="flex items-center gap-2 text-red-500 text-xs font-medium uppercase tracking-widest font-mono"
+              >
+                <span>Grade 4</span>
+                <span class="text-stone-300">•</span>
+                <span>2025 Season</span>
+              </div>
+              <h3 class="text-2xl font-semibold text-stone-900 tracking-tight">
+                Express United
+              </h3>
+            </div>
+
+            <!-- Stats Grid -->
+            <div
+              class="grid grid-cols-3 gap-4 py-5 border-y border-stone-100 mb-2"
+            >
+              <div>
+                <div
+                  class="text-[10px] uppercase tracking-wider text-stone-400 font-mono mb-1.5"
+                >
+                  Coach
+                </div>
+                <div class="text-sm font-medium text-stone-900">Foster</div>
+              </div>
+              <div>
+                <div
+                  class="text-[10px] uppercase tracking-wider text-stone-400 font-mono mb-1.5"
+                >
+                  Roster
+                </div>
+                <div class="text-sm font-medium text-stone-900">7 Players</div>
+              </div>
+              <div class="">
+                <div
+                  class="text-[10px] uppercase tracking-wider text-stone-400 font-mono mb-1.5"
+                >
+                  Status
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <span class="relative flex h-2 w-2">
+                    <span
+                      class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"
+                    ></span>
+                    <span
+                      class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"
+                    ></span>
+                  </span>
+                  <span class="text-sm font-medium text-stone-900">Active</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Schedule List -->
+            <div class="space-y-4 mt-auto pt-4">
+              <div class="flex items-center justify-between">
+                <span
+                  class="text-[10px] font-medium text-stone-400 uppercase tracking-widest font-mono"
+                  >Next Event</span
+                >
+              </div>
+
+              <div
+                class="flex items-center justify-between group cursor-pointer hover:bg-stone-50 -mx-2 px-2 py-1.5 rounded-md transition-colors"
+              >
+                <div class="flex flex-col gap-0.5">
+                  <div class="flex items-center gap-2">
+                    <span
+                      class="text-[10px] font-mono text-stone-500 uppercase tracking-wider"
+                      >Mon</span
+                    >
+                    <span
+                      class="text-sm font-medium text-stone-900 group-hover:text-red-600 transition-colors"
+                      >Team Practice</span
+                    >
+                  </div>
+                  <div class="flex items-center gap-1 text-stone-500">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="10"
+                      height="10"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="lucide lucide-map-pin"
+                    >
+                      <path
+                        d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"
+                      ></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    <span class="text-[11px]">Monroe MS Gym</span>
+                  </div>
+                </div>
+                <div
+                  class="text-xs font-mono font-medium text-red-600 bg-red-50 border border-red-100 px-2 py-1 rounded"
+                >
+                  6:00 PM
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="mt-auto bg-stone-50 px-5 py-3 border-t border-stone-100 flex items-center justify-between group-hover:bg-stone-50/80 transition-colors"
+          >
+            <div
+              class="flex items-center gap-1.5 text-[10px] text-stone-500 uppercase tracking-wider font-medium"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="12"
+                height="12"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-map-pin text-stone-400"
+              >
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              Monroe MS
+            </div>
+            <a
+              href="#"
+              class="text-xs font-medium text-stone-900 hover:text-red-600 transition-colors flex items-center gap-1"
+            >
+              Details
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="12"
+                height="12"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-arrow-right"
+              >
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div
+          class="group bg-white rounded-lg border border-stone-200 hover:border-stone-300 hover:shadow-[0_8px_30px_rgba(0,0,0,0.04)] transition-all duration-300 flex flex-col overflow-hidden"
+        >
+          <div class="px-5 pt-5 pb-3">
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex items-center gap-2">
+                <span
+                  class="inline-flex items-center justify-center w-6 h-6 rounded bg-stone-100 border border-stone-200 text-[10px] font-bold text-stone-700 font-mono"
+                  >4</span
+                >
+                <h3 class="text-sm font-semibold text-stone-900">
+                  Express United
+                </h3>
+              </div>
+              <div class="flex gap-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-green-500"></span>
+                <span class="w-1.5 h-1.5 rounded-full bg-green-500"></span>
+                <span class="w-1.5 h-1.5 rounded-full bg-stone-200"></span>
+              </div>
+            </div>
+
+            <div class="space-y-3 mb-5">
+              <div
+                class="flex justify-between items-center text-xs pb-2 border-b border-stone-100"
+              >
+                <span class="text-stone-500">Head Coach</span>
+                <span class="font-medium text-stone-900">Grisby/Evans</span>
+              </div>
+              <div
+                class="flex justify-between items-center text-xs pb-2 border-b border-stone-100"
+              >
+                <span class="text-stone-500">Roster</span>
+                <span class="font-medium text-stone-900 font-mono"
+                  >8 Players</span
+                >
+              </div>
+              <div class="flex justify-between items-center text-xs">
+                <span class="text-stone-500">Next Practice</span>
+                <span class="font-medium text-red-600 font-mono"
+                  >Tue 6:00 PM</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="mt-auto bg-stone-50 px-5 py-3 border-t border-stone-100 flex items-center justify-between group-hover:bg-stone-50/80 transition-colors"
+          >
+            <div
+              class="flex items-center gap-1.5 text-[10px] text-stone-500 uppercase tracking-wider font-medium"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="12"
+                height="12"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-map-pin text-stone-400"
+              >
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              Northwest HS
+            </div>
+            <a
+              href="#"
+              class="text-xs font-medium text-stone-900 hover:text-red-600 transition-colors flex items-center gap-1"
+            >
+              Details
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="12"
+                height="12"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-arrow-right"
+              >
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div
+          class="group bg-white rounded-lg border border-stone-200 hover:border-stone-300 hover:shadow-[0_8px_30px_rgba(0,0,0,0.04)] transition-all duration-300 flex flex-col overflow-hidden"
+        >
+          <div class="px-5 pt-5 pb-3">
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex items-center gap-2">
+                <span
+                  class="inline-flex items-center justify-center w-6 h-6 rounded bg-stone-100 border border-stone-200 text-[10px] font-bold text-stone-700 font-mono"
+                  >5</span
+                >
+                <h3 class="text-sm font-semibold text-stone-900">
+                  Express United
+                </h3>
+              </div>
+              <div class="flex gap-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-green-500"></span>
+                <span class="w-1.5 h-1.5 rounded-full bg-stone-200"></span>
+                <span class="w-1.5 h-1.5 rounded-full bg-stone-200"></span>
+              </div>
+            </div>
+
+            <div class="space-y-3 mb-5">
+              <div
+                class="flex justify-between items-center text-xs pb-2 border-b border-stone-100"
+              >
+                <span class="text-stone-500">Head Coach</span>
+                <span class="font-medium text-stone-900">Perry</span>
+              </div>
+              <div
+                class="flex justify-between items-center text-xs pb-2 border-b border-stone-100"
+              >
+                <span class="text-stone-500">Roster</span>
+                <span class="font-medium text-stone-900 font-mono"
+                  >11 Players</span
+                >
+              </div>
+              <div class="flex justify-between items-center text-xs">
+                <span class="text-stone-500">Next Practice</span>
+                <span class="font-medium text-red-600 font-mono"
+                  >Tue 6:00 PM</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="mt-auto bg-stone-50 px-5 py-3 border-t border-stone-100 flex items-center justify-between group-hover:bg-stone-50/80 transition-colors"
+          >
+            <div
+              class="flex items-center gap-1.5 text-[10px] text-stone-500 uppercase tracking-wider font-medium"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="12"
+                height="12"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-map-pin text-stone-400"
+              >
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              Northwest HS
+            </div>
+            <a
+              href="#"
+              class="text-xs font-medium text-stone-900 hover:text-red-600 transition-colors flex items-center gap-1"
+            >
+              Details
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="12"
+                height="12"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-arrow-right"
+              >
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div
+          class="group bg-white rounded-lg border border-stone-200 hover:border-stone-300 hover:shadow-[0_8px_30px_rgba(0,0,0,0.04)] transition-all duration-300 flex flex-col overflow-hidden"
+        >
+          <div class="px-5 pt-5 pb-3">
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex items-center gap-2">
+                <span
+                  class="inline-flex items-center justify-center w-6 h-6 rounded bg-stone-100 border border-stone-200 text-[10px] font-bold text-stone-700 font-mono"
+                  >6</span
+                >
+                <h3 class="text-sm font-semibold text-stone-900">
+                  Express United
+                </h3>
+              </div>
+              <div class="flex gap-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-green-500"></span>
+                <span class="w-1.5 h-1.5 rounded-full bg-stone-200"></span>
+                <span class="w-1.5 h-1.5 rounded-full bg-stone-200"></span>
+              </div>
+            </div>
+
+            <div class="space-y-3 mb-5">
+              <div
+                class="flex justify-between items-center text-xs pb-2 border-b border-stone-100"
+              >
+                <span class="text-stone-500">Head Coach</span>
+                <span class="font-medium text-stone-900">Todd</span>
+              </div>
+              <div
+                class="flex justify-between items-center text-xs pb-2 border-b border-stone-100"
+              >
+                <span class="text-stone-500">Roster</span>
+                <span class="font-medium text-stone-900 font-mono"
+                  >10 Players</span
+                >
+              </div>
+              <div class="flex justify-between items-center text-xs">
+                <span class="text-stone-500">Next Practice</span>
+                <span class="font-medium text-red-600 font-mono"
+                  >Tue 6:00 PM</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="mt-auto bg-stone-50 px-5 py-3 border-t border-stone-100 flex items-center justify-between group-hover:bg-stone-50/80 transition-colors"
+          >
+            <div
+              class="flex items-center gap-1.5 text-[10px] text-stone-500 uppercase tracking-wider font-medium"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="12"
+                height="12"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-map-pin text-stone-400"
+              >
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              McMillan MS
+            </div>
+            <a
+              href="#"
+              class="text-xs font-medium text-stone-900 hover:text-red-600 transition-colors flex items-center gap-1"
+            >
+              Details
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="12"
+                height="12"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-arrow-right"
+              >
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div
+          class="group bg-white rounded-lg border border-stone-200 hover:border-stone-300 hover:shadow-[0_8px_30px_rgba(0,0,0,0.04)] transition-all duration-300 flex flex-col overflow-hidden"
+        >
+          <div class="px-5 pt-5 pb-3">
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex items-center gap-2">
+                <span
+                  class="inline-flex items-center justify-center w-6 h-6 rounded bg-stone-100 border border-stone-200 text-[10px] font-bold text-stone-700 font-mono"
+                  >6</span
+                >
+                <h3 class="text-sm font-semibold text-stone-900">
+                  Express United
+                </h3>
+              </div>
+              <div class="flex gap-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-green-500"></span>
+                <span class="w-1.5 h-1.5 rounded-full bg-stone-200"></span>
+                <span class="w-1.5 h-1.5 rounded-full bg-stone-200"></span>
+              </div>
+            </div>
+
+            <div class="space-y-3 mb-5">
+              <div
+                class="flex justify-between items-center text-xs pb-2 border-b border-stone-100"
+              >
+                <span class="text-stone-500">Head Coach</span>
+                <span class="font-medium text-stone-900">Scott</span>
+              </div>
+              <div
+                class="flex justify-between items-center text-xs pb-2 border-b border-stone-100"
+              >
+                <span class="text-stone-500">Roster</span>
+                <span class="font-medium text-stone-900 font-mono"
+                  >9 Players</span
+                >
+              </div>
+              <div class="flex justify-between items-center text-xs">
+                <span class="text-stone-500">Next Practice</span>
+                <span class="font-medium text-red-600 font-mono"
+                  >Tue 6:00 PM</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="mt-auto bg-stone-50 px-5 py-3 border-t border-stone-100 flex items-center justify-between group-hover:bg-stone-50/80 transition-colors"
+          >
+            <div
+              class="flex items-center gap-1.5 text-[10px] text-stone-500 uppercase tracking-wider font-medium"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="12"
+                height="12"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-map-pin text-stone-400"
+              >
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              McMillan MS
+            </div>
+            <a
+              href="#"
+              class="text-xs font-medium text-stone-900 hover:text-red-600 transition-colors flex items-center gap-1"
+            >
+              Details
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="12"
+                height="12"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-arrow-right"
+              >
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div
+          class="group bg-white rounded-lg border border-stone-200 hover:border-stone-300 hover:shadow-[0_8px_30px_rgba(0,0,0,0.04)] transition-all duration-300 flex flex-col overflow-hidden"
+        >
+          <div class="px-5 pt-5 pb-3">
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex items-center gap-2">
+                <span
+                  class="inline-flex items-center justify-center w-6 h-6 rounded bg-stone-100 border border-stone-200 text-[10px] font-bold text-stone-700 font-mono"
+                  >7</span
+                >
+                <h3 class="text-sm font-semibold text-stone-900">
+                  Express United
+                </h3>
+              </div>
+              <div class="flex gap-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-stone-300"></span>
+                <span class="w-1.5 h-1.5 rounded-full bg-stone-200"></span>
+                <span class="w-1.5 h-1.5 rounded-full bg-stone-200"></span>
+              </div>
+            </div>
+
+            <div class="space-y-3 mb-5">
+              <div
+                class="flex justify-between items-center text-xs pb-2 border-b border-stone-100"
+              >
+                <span class="text-stone-500">Head Coach</span>
+                <span class="font-medium text-stone-900">TBD</span>
+              </div>
+              <div
+                class="flex justify-between items-center text-xs pb-2 border-b border-stone-100"
+              >
+                <span class="text-stone-500">Roster</span>
+                <span class="font-medium text-stone-900 font-mono"
+                  >7 Players</span
+                >
+              </div>
+              <div class="flex justify-between items-center text-xs">
+                <span class="text-stone-500">Next Practice</span>
+                <span class="font-medium text-red-600 font-mono"
+                  >Mon 6:00 PM</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="mt-auto bg-stone-50 px-5 py-3 border-t border-stone-100 flex items-center justify-between group-hover:bg-stone-50/80 transition-colors"
+          >
+            <div
+              class="flex items-center gap-1.5 text-[10px] text-stone-500 uppercase tracking-wider font-medium"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="12"
+                height="12"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-map-pin text-stone-400"
+              >
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              Central HS
+            </div>
+            <a
+              href="#"
+              class="text-xs font-medium text-stone-900 hover:text-red-600 transition-colors flex items-center gap-1"
+            >
+              Details
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="12"
+                height="12"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-arrow-right"
+              >
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer
+      class="bg-[#050505] w-full border-t border-white/10 pt-16 pb-12 relative overflow-hidden text-[#8A8F98]"
+    >
+      <div class="max-w-[1400px] mx-auto px-6 relative z-10">
+        <div
+          class="flex flex-col md:flex-row justify-between items-start gap-12 mb-16"
+        >
+          <!-- Brand Column -->
+          <div class="max-w-xs">
+            <div class="flex items-center gap-2 mb-4">
+              <div
+                class="w-5 h-5 rounded bg-gradient-to-tr from-red-600 to-orange-600 flex items-center justify-center"
+              >
+                <span
+                  class="font-oswald font-bold text-white text-[8px] italic leading-none pt-0.5"
+                  >TNE</span
+                >
+              </div>
+              <span
+                class="font-oswald font-bold text-white text-lg tracking-tight italic"
+              >
+                UNITED<span class="text-stone-500">EXPRESS</span>
+              </span>
+            </div>
+            <p class="text-xs leading-6 text-[#8A8F98] mb-6">
+              Elite youth basketball development in Omaha. Building the next
+              generation of athletes through character, discipline, and skill.
+            </p>
+            <div class="flex items-center gap-4">
+              <a
+                href="#"
+                class="text-white/40 hover:text-white transition-colors"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-instagram"
+                >
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                  <path
+                    d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                  ></path>
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                </svg>
+              </a>
+              <a
+                href="#"
+                class="text-white/40 hover:text-white transition-colors"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-twitter"
+                >
+                  <path
+                    d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"
+                  ></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Links Grid -->
+          <div class="grid grid-cols-3 gap-12">
+            <div>
+              <h4
+                class="font-mono text-[10px] text-white/50 uppercase tracking-widest mb-4"
+              >
+                Season
+              </h4>
+              <ul class="space-y-2.5 text-xs">
+                <li>
+                  <a href="#" class="hover:text-white transition-colors"
+                    >Schedule</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="hover:text-white transition-colors"
+                    >Standings</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="hover:text-white transition-colors"
+                    >Tournament Info</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h4
+                class="font-mono text-[10px] text-white/50 uppercase tracking-widest mb-4"
+              >
+                Team
+              </h4>
+              <ul class="space-y-2.5 text-xs">
+                <li>
+                  <a href="#" class="hover:text-white transition-colors"
+                    >Coaches</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="hover:text-white transition-colors"
+                    >Roster</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="hover:text-white transition-colors"
+                    >Alumni</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h4
+                class="font-mono text-[10px] text-white/50 uppercase tracking-widest mb-4"
+              >
+                Support
+              </h4>
+              <ul class="space-y-2.5 text-xs">
+                <li>
+                  <a href="#" class="hover:text-white transition-colors"
+                    >Parent Portal</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="hover:text-white transition-colors"
+                    >Contact</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="hover:text-white transition-colors"
+                    >Uniforms</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4"
+        >
+          <div class="text-[10px] text-white/20 font-mono">
+            © 2025 TNE United Express.
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="w-1 h-1 rounded-full bg-green-500"></span>
+            <span
+              class="text-[10px] font-mono text-white/40 uppercase tracking-wide"
+            >
+              Registration Open
+            </span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
